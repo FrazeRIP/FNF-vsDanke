@@ -1,12 +1,38 @@
 
 function onBeatHit( ... )
-	--if curBeat == 4 then
-	--DOIT()
-	--end
+	if curBeat == 68 then
+		DOIT()
+	end
+
+	if curBeat == 132 then
+	StarFXEnable(true)
+	
+	doTweenAlpha('WhiteEdgeA', 'WhiteEdge', .3, 2,'cubeOut')
+	end
+
+
+	if curBeat == 196 then
+	StarFXEnable(false)
+	doTweenAlpha('WhiteEdgeA', 'WhiteEdge', 0, 2,'cubeOut')
+	DOIT()
+	end
+
+	
+	if curBeat == 260 then
+	StarFXEnable(true)
+	doTweenAlpha('WhiteEdgeA', 'WhiteEdge', .3, 2,'cubeOut')
+	end
+
+	if curBeat == 324 then
+	StarFXEnable(false)
+	doTweenAlpha('WhiteEdgeA', 'WhiteEdge', 0, 2,'cubeOut')
+	end
+
 end
 
 function DOIT( ... )
-	doTweenAlpha('WhiteEdgeAStart', 'WhiteEdge', .6, 0.001)
+	cameraFlash('hud','FFEBC4',.75)
+	--doTweenAlpha('WhiteEdgeAStart', 'WhiteEdge', .6, 0.001)
 	setProperty('isPlayFX',true)
 end
 
